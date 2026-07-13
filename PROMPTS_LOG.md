@@ -3,7 +3,6 @@
 **Proyecto**: Prueba Técnica BCI - NestJS Backend for Frontend  
 **Fecha Inicio**: 2026-07-13  
 **Responsable**: Pedro Perez Iturriaga  
-**Co-Autor**: Oz <oz-agent@warp.dev>
 
 ---
 
@@ -176,4 +175,3 @@ Se realizó la migración completa de un endpoint `GET /api/v1/elements` desde u
 ---
 
 **Estado Final**: ✅ COMPLETADO  
-Co-Authored-By: Oz <oz-agent@warp.dev>
